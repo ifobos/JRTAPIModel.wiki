@@ -1,4 +1,3 @@
-# Configuration
 ### -API_URL
 ```objc
  - (NSString *)API_URL;
