@@ -29,13 +29,13 @@ JRTAPIModel possessing the most common implementation of AFNetworking within a s
 
 ## Table of Contents
 
-* [Configuration](#Configuration)
+* [Configuration](#configuration)
+* [GET](#get)
+* [POST](#post)
+* [PUT](#put)
+* [DELETE](#delete)
 * [Generic Request](#generic-request)
-* [GET](#GET)
-* [POST](#POST)
-* [PUT](#PUT)
-* [DELETE](#DELETE)
-* [Reachability](#Reachability)
+* [Reachability](#reachability)
 
 ## Configuration
 ### -API_URL
@@ -120,9 +120,9 @@ This method should be implemented in a subclass. This method is executed every y
  }
 ```
 
-## Generic Request
 ## GET
 ## POST
 ## PUT
 ## DELETE
+## Generic Request
 ## Reachability
