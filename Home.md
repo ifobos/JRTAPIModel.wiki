@@ -30,9 +30,6 @@ JRTAPIModel possessing the most common implementation of AFNetworking within a s
 ## Table of Contents
 
 * [Configuration](#Configuration)
-   * [-API_URL](#-API_URL)
-   * [-headerWithSuccess:failure:](#-headerWithSuccess:failure:)
-   * [-catchFailureOperation:error:requestType:path:params:success:failure:](#-catchFailureOperation:error:requestType:path:params:success:failure:)
 * [Generic Request](#generic-request)
 * [GET](#GET)
 * [POST](#POST)
