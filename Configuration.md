@@ -1,4 +1,6 @@
-### -API_URL
+===
+
+#### -API_URL
 ```objc
  - (NSString *)API_URL;
 ```
@@ -12,7 +14,9 @@ This is a configuration method that must be implemented in a subclass. This meth
  }
 ```
 
-### -headerWithSuccess:failure:
+===
+
+#### -headerWithSuccess:failure:
 ```objc
 - (void)headerWithSuccess:(void (^)(NSArray *headers))successHeader
                   failure:(void (^)(NSError *error))failure;
@@ -36,7 +40,9 @@ This is a configuration method that must be implemented in a subclass. This meth
  }
 ```
 
-### -catchFailureOperation:error:requestType:path:params:success:failure:
+===
+
+#### -catchFailureOperation:error:requestType:path:params:success:failure:
 ```objc
 - (void)catchFailureOperation:(NSURLSessionTask *)operation
                         error:(NSError *)error
